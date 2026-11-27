@@ -1,4 +1,4 @@
-# dusk bot downloads
+# madani bot downloads
 
 Installers for dusk bot. Get them from https://madani.bot/download.
 
